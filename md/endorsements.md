@@ -30,21 +30,23 @@ Things I like or recommend — websites, videos, tools, media, and more — in n
 ## Livestreamers
 
 - [ExtraTricky](https://www.twitch.tv/extratricky) – chill MMO gameplay and some other games
-- [Pjii](https://www.twitch.tv/pjii) – retired Banjo-Tooie speedrunner who plays other games now
+- [Pjii](https://www.twitch.tv/pjii) – retired Banjo-Tooie speedrunner who sometimes plays other stuff
 - [Funderful](https://www.twitch.tv/funderful) – Banjo-Kazooie speedrunner
+- [Azmi1](https://www.twitch.tv/azmi1) – Banjo game speedrunner, but mostly other chill gameplay
+- [FlameForged](https://www.twitch.tv/flameforged) – MMO player, Banjo game speedrunner, etc.
 
 ## Gadgets & tools
 
 - [YubiKey](https://www.yubico.com) – nice hardware security modules
 - [iFixit tools](https://www.ifixit.com/Tools) – nice multi-bit screwdriver sets, etc. for repair
-- [LTT screwdriver](https://www.lttstore.com/products/screwdriver) – it's a good screwdriver
+- [LTT screwdriver](https://www.lttstore.com/products/screwdriver) – it is a good screwdriver
 
 ## Software
 
 - [KeePass XC](https://keepassxc.org/) – open-source and cross-platform password management software
 - [Keepassium](https://keepassium.com/) – iOS password management app (KeePass-based)
 
-## Tangible things
+## Miscellaneous tangible things
 
 - [Darn Tough socks](https://darntough.com/) – don't even try to find better socks
 - [rOtring 600](https://www.rotring.com/pens/rotring-600-ballpoint-pen/SAP_2032577.html) – my favorite ballpoint pen
@@ -59,7 +61,13 @@ Things I like or recommend — websites, videos, tools, media, and more — in n
 - [TIMEMORE electronic scale](https://www.timemore.com/collections/coffee-scale/products/timemore-basic-2-0-electronic-espresso-scale-with-timer)
 - [Fino 1L gooseneck kettle](https://www.hickitchen.com/6576-fino-kettle-1l-bx)
 
-## Video games
+## Miscellaneous internet things
+
+- [Practical Typography](https://practicaltypography.com/) – web book for learning good typography
+- [pokeworld](https://www.extratricky.com/pokeworld/rb/1) – tool for visualizing the Kanto overworld
+- [pokered disassembly](https://github.com/pret/pokered) – disassembly of Pokémon Red/Blue
+
+## Favorite video games
 
 - [_Banjo-Kazooie_ (N64)](https://en.wikipedia.org/wiki/Banjo-Kazooie_(video_game))
 - [_Banjo-Tooie_ (N64)](https://en.wikipedia.org/wiki/Banjo-Tooie)
@@ -68,33 +76,31 @@ Things I like or recommend — websites, videos, tools, media, and more — in n
 - [_Pikmin_ (GameCube)](https://en.wikipedia.org/wiki/Pikmin)
 - [_EarthBound_ (SNES)](https://en.wikipedia.org/wiki/EarthBound)
 
-## Movies
+## Favorite movies
 
-- _Pan's Labyrinth_
-- _Pulp Fiction_
-- _Django Unchained_
-- _Reservoir Dogs_
-- _Kill Bill_
-- _Scream_
-- _Mulholland Drive_
-- _The Prestige_
-- _Fight Club_
-- _Memento_
-- _The Matrix_
-- _American Beauty_
+- _Pan's Labyrinth_ (2006)
+- _Pulp Fiction_ (1994)
+- _Django Unchained_ (2012)
+- _Reservoir Dogs_ (1992)
+- _Kill Bill: Vol. 1_ (2003)
+- _Kill Bill: Vol. 2_ (2004)
+- _Scream_ (1996)
+- _Mulholland Drive_ (2001)
+- _The Prestige_ (2006)
+- _Fight Club_ (1999)
+- _Memento_ (2000)
+- _The Matrix_ (1999)
+- _American Beauty_ (1999)
+- _No Country for Old Men_ (2007)
 
-## TV shows
+## Favorite TV shows
 
-- _Twin Peaks_
-- _The IT Crowd_
-- _Severance_
-- _Breaking Bad_
-- _The Sopranos_
-- _Seinfeld_
-- _The King of Queens_
-
-## Miscellaneous
-
-- [Practical Typography](https://practicaltypography.com/) – web book for learning good typography
-- [pokeworld](https://www.extratricky.com/pokeworld/rb/1) – tool for visualizing the Kanto overworld
-- [pokered disassembly](https://github.com/pret/pokered) – disassembly of Pokémon Red/Blue
+- _Twin Peaks_ (1990)
+- _The IT Crowd_ (2006)
+- _Severance_ (2022)
+- _Dark_ (2017)
+- _Breaking Bad_ (2008)
+- _The Sopranos_ (1999)
+- _Seinfeld_ (1989)
+- _The King of Queens_ (1998)
+- _South Park_ (1997)

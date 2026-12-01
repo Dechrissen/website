@@ -4,14 +4,14 @@ title: Derek's Computing Setup
 
 # Derek's Computing Setup
 
-_Last updated: 28 June 2026_
+_Last updated: 29 November 2026_
 
-My current computing configuration — machines, specs, peripherals.
+An overview of my current computing configuration — machines, specs, peripherals.
 
 ## Workstation
 
 - Model: [Custom build](/blog/linux-workstation)
-- OS: Arch Linux
+- OS: Debian w/ GNOME
 - CPU: AMD Ryzen 9 5900XT (16C/32T) @ 4.9 GHz
 - RAM: 32 GB Crucial Ballistix DDR4 @ 3600 MT/s
 - GPU: AMD Radeon RX 6700 XT (12 GB)
@@ -40,14 +40,16 @@ My current computing configuration — machines, specs, peripherals.
 - MacBook Air M4 
 - ThinkPad X220 ([upgraded](/blog/thinkpad-x220))
 
-## Home server
+## Storage server
 
-(Section will be updated soon)
 - Model: Custom build
 - OS: Unraid
-- Motherboard: Supermicro something
-- RAM: Some kind of ECC RAM
-- CPU: Some Intel Xeon CPU
+- CPU: Intel Xeon E3-1240 v2
+- RAM: 16 GB DDR3 ECC
+- Motherboard: Supermicro X9SCM-F
+- CPU cooler: Noctua NH-U9S
+- Fans: 2x Noctua NF-P12 redux-1300 (intake), 1x Noctua NF-P12 redux-900 (exhaust)
+- Disks: Western Digital Red Plus (10 TB usable)
 
 ## Peripherals
 

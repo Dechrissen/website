@@ -171,3 +171,29 @@ Party breakdown:
 - Gliscor [Hyper Cutter] / Razor Claw / Earthquake, Aerial Ace, Slash, Swords Dance
 - Lickilicky [Own Tempo] / Silk Scarf / Return, Power Whip, Screech, Rock Slide
 - Altaria [Natural Cure] / Dragon Fang / Iron Tail, Fly, Dragon Pulse, Dragon Dance
+
+## Entry 9
+Version: Black
+
+Date: August 2026 – November 2026
+
+Party: Samurott, Sawk, Gothitelle, Sawsbuck, Druddigon, Mandibuzz
+
+Notes: This run did not utilize a [Dexelect](https://github.com/Dechrissen/dexelect)-generated party. Part of the reason for this playthrough was to be able to take notes along the way on route order and progression, so I could implement Gen 5 in Dexelect afterward.
+
+The issue I've consistently had with Gen 5 is that I never mentally retain much about it after I finish a playthrough. Granted, I have not finished many playthroughs of Gen 5 in total, because I also never really enjoyed it. In the context of the games getting progressively worse since Gen 6 (in my opinion), I felt that I should return to Gen 5 to see if my opinion had changed. The answer is: not really. I think Black/White 1 are generally bland, uninspired, and very linear (not that Pokémon games are usually very challenging navigation-wise, but there are really no wrong turns you could possibly make from Nuvema Town to the Pokémon League — it's just a straight path). There's more to say about the game, but I'll save that for a blog post. But at any rate, I think the reason I never retain the details about the game is because it's bland and unfun, and this is something I experienced again during this playthrough; I barely remember the beginning of the run.
+
+I decided to keep my starter this time (I've been electing to trash my starters or exclude them from my Dexelect parties). With this party, I didn't seem to struggle with any of the Gym leaders or boss battles. If I remember correctly, Sawk handled a lot of the early game for me, including the Normal-type leader Lenora. It was helpful to have a Bulk Up user in case for some reason I needed to get to +6 and sweep (though I don't think it ever came to this). Gothitelle is a member I thought would pull its weight far more than it actually did. I rarely sent it out, if at all, even as a strong Psychic user. I think this mostly came down to the lack of need for the Psychic type advantage. Sawsbuck was actually quite viable with Horn Leech as its main physical Grass-type STAB attack, since its attack stat is quite high. But Grass utility doesn't come up that much, at least not in a situation that isn't already covered by Samurott's Water.
+
+Druddigon was the first addition since Sawk that was clearly an asset. Since it had Sheer Force, it made it a good all-around physical attacker with 4 powerful differently-typed moves (Normal, Dark, Dragon, and Ghost) for coverage. I definitely sent Druddigon out often, even though it was a fairly late-game addition. My final member, Mandibuzz, was a result of me scrounging to pick something for the sixth slot before it was too late. Actually, it was surprisingly capable and defensive, and it was my highest level going into the League. I believe I sent it out first for all four of the Elite Four battles, and it was useful in all of those cases without needing to switch to something else. Of all the Elite Four battles, Caitlin was by far the most challenging; her Sigilyph was a heavy hitter while also taking many hits to whittle down to zero. Her Gothitelle also dealt a lot of damage per hit. But in the end, Mandibuzz's Dark moves were helpful, even though I needed to do a lot of party juggling and item using.
+
+The N and Ghetsis battles were less interesting because the addition of Reshiram (for which Sawsbuck was swapped out) means less of my original party has a chance to shine. Reshiram does prove to be useful and handles several of their Pokémon quite easily, or sets them up to be knocked out by my other members.
+
+Party breakdown:
+
+- Samurott [Torrent] / Mystic Water / Aqua Tail, Slash, Surf, Aqua Jet
+- Sawk [Inner Focus] / Expert Belt / Double Kick, Brick Break, Dig, Bulk Up
+- Gothitelle [Frisk] / BrightPowder / Fake Tears, Psyshock, Psychic, Faint Attack
+- Sawsbuck [Sap Sipper] / Miracle Seed / Jump Kick, Horn Leech, Energy Ball, Take Down
+- Druddigon [Sheer Force] / Dragon Fang / Strength, Crunch, Dragon Claw, Shadow Claw
+- Mandibuzz [Overcoat] / BlackGlasses / Punishment, Fly, Dark Pulse, Air Slash
