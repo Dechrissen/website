@@ -40,11 +40,19 @@ Things I like or recommend — websites, videos, tools, media, and more — in n
 - [YubiKey](https://www.yubico.com) – nice hardware security modules
 - [iFixit tools](https://www.ifixit.com/Tools) – nice multi-bit screwdriver sets, etc. for repair
 - [LTT screwdriver](https://www.lttstore.com/products/screwdriver) – it is a good screwdriver
+- [insideGadgets Game Boy flash cartridges](https://shop.insidegadgets.com/choosing-a-flash-cart/) – very high quality and reliable flash carts
+- [GBxCart RW](https://shop.insidegadgets.com/product/gbxcart-rw/) – Game Boy cartridge reader/writer/flasher
 
 ## Software
 
 - [KeePass XC](https://keepassxc.org/) – open-source and cross-platform password management software
 - [Keepassium](https://keepassium.com/) – iOS password management app (KeePass-based)
+
+## Miscellaneous internet things
+
+- [Practical Typography](https://practicaltypography.com/) – web book for learning good typography
+- [pokeworld](https://www.extratricky.com/pokeworld/rb/1) – tool for visualizing the Kanto overworld
+- [pokered disassembly](https://github.com/pret/pokered) – disassembly of Pokémon Red/Blue
 
 ## Miscellaneous tangible things
 
@@ -60,12 +68,6 @@ Things I like or recommend — websites, videos, tools, media, and more — in n
 - [TIMEMORE C2 grinder](https://www.timemore.com/collections/coffee-grinder-manual/products/timemore-chestnut-c2-max-manual-coffee-grinder?variant=44707162652914)
 - [TIMEMORE electronic scale](https://www.timemore.com/collections/coffee-scale/products/timemore-basic-2-0-electronic-espresso-scale-with-timer)
 - [Fino 1L gooseneck kettle](https://www.hickitchen.com/6576-fino-kettle-1l-bx)
-
-## Miscellaneous internet things
-
-- [Practical Typography](https://practicaltypography.com/) – web book for learning good typography
-- [pokeworld](https://www.extratricky.com/pokeworld/rb/1) – tool for visualizing the Kanto overworld
-- [pokered disassembly](https://github.com/pret/pokered) – disassembly of Pokémon Red/Blue
 
 ## Favorite video games
 
@@ -84,7 +86,6 @@ Things I like or recommend — websites, videos, tools, media, and more — in n
 - _Reservoir Dogs_ (1992)
 - _Kill Bill: Vol. 1_ (2003)
 - _Kill Bill: Vol. 2_ (2004)
-- _Scream_ (1996)
 - _Mulholland Drive_ (2001)
 - _The Prestige_ (2006)
 - _Fight Club_ (1999)

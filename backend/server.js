@@ -49,7 +49,8 @@ http.createServer((req, res) => {
 		extensions: [...bindings],
 		metadata: true,
 		openLinksInNewWindow: true,
-		parseImgDimension: true
+		parseImgDimension: true,
+		ghCompatibleHeaderId: true // makes a heading "Cool Section" into id="cool-section" (instead of the default id="coolsection")
 	});
 
 	if ((req.url === '/' || req.url === '/home')) {
