@@ -5,11 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" type="image/png" href="/static/images/pixel_coffee_mug.png">
     <meta name="author" content="Derek Andersen">
-    <meta name="description" content="{{title}}">
+    {{#description}}<meta name="description" content="{{{description}}}">{{/description}}
     <link rel="stylesheet" type="text/css" href="/styles/main.css" />
     <!--<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />-->
     <!--<script src='/javascript/color-theme-toggle.js'></script>-->
-    <title>{{pagetitle}} | Derek Andersen</title>
+    <title>{{{pagetitle}}} | Derek Andersen</title>
+
+    <!--og tags-->
+    <meta property="og:site_name" content="Derek Andersen">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="{{{pagetitle}}} | Derek Andersen">
+    {{#description}}<meta property="og:description" content="{{{description}}}">{{/description}}
+    <meta property="og:image" content="https://derekandersen.net/static/images/pixel_coffee_mug.png">
+    <!--og tags-->
   </head>
   <body>
     <div class="wrapper">

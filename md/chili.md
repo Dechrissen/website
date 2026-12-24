@@ -1,5 +1,6 @@
 ---
 title: Derek's Chili
+description: Derek Andersen's chili recipe.
 ---
 
 # Derek's Chili

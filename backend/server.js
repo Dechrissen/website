@@ -10,6 +10,15 @@ const path = require("path");
 const config = require("./config.json");
 
 
+const descriptions = {
+	Home: "The personal website of Derek Andersen on the World Wide Web!",
+	About: "About Derek Andersen (Dechrissen): background, interests, and what this website is for.",
+	Projects: "Personal projects by Derek Andersen, including software, games, and writing.",
+	Blog: "Blog posts by Derek Andersen about technology, life, games, creativity, and more.",
+	Software: "Software written by Derek Andersen.",
+	Solus: "The Pokémon Solus project homepage. Solus RGB is a minimal, faithful, solo-focused romhack."
+};
+
 // create webserver
 http.createServer((req, res) => {
 	// 404 fallback
@@ -29,7 +38,7 @@ http.createServer((req, res) => {
 	console.log('Browser requested ' + urlObj.pathname);
 
 	var mainPages = ['about', 'projects', 'directory', 'contact']; // excluding blog as it's handled separately
-	var secondaryPages = ['support', 'solus', 'daisy', 'software'];
+	var secondaryPages = ['support', 'solus', 'software'];
 
 	// class map to map html tags to certain classes so that css can select them
 	// this makes all the <p> tags in the blog posts "text" class
@@ -45,12 +54,33 @@ http.createServer((req, res) => {
 		}));
 
 	// make a new showdown converter with the bindings from the class map
-	converter = new showdown.Converter({
+	const converter = new showdown.Converter({
 		extensions: [...bindings],
 		metadata: true,
 		openLinksInNewWindow: true,
-		parseImgDimension: true,
+		parseImgDimensions: true,
 		ghCompatibleHeaderId: true // makes a heading "Cool Section" into id="cool-section" (instead of the default id="coolsection")
+	});
+
+	// second converter for MD pages
+	const mdConverter = new showdown.Converter({
+		extensions: [
+			...bindings,
+			{
+				type: 'output',
+				regex: /<img(?![^>]*\sclass=)/g,
+				replace: '<img class="portrait"'
+			},
+			{
+				type: 'output',
+				regex: /<ul>/g,
+				replace: '<ul class="compact-list">'
+			}
+		],
+		metadata: true,
+		openLinksInNewWindow: true,
+		parseImgDimensions: true,
+		ghCompatibleHeaderId: true
 	});
 
 	if ((req.url === '/' || req.url === '/home')) {
@@ -67,6 +97,7 @@ http.createServer((req, res) => {
 				return;
 		}
 			catch (err) {
+				responseCode = 404;
 				console.error(err);
 		}
 	}
@@ -75,6 +106,7 @@ http.createServer((req, res) => {
 	else if (req.url === '/blog') {
 		var view = {
 			pagetitle: "Blog",
+			description: descriptions.Blog,
 			pagecontent: "<h1>All posts</h1>",
 			"entries": [],
 			footer: footer,
@@ -169,6 +201,7 @@ http.createServer((req, res) => {
 			return;
 		}
 		catch (err) {
+			responseCode = 404;
 			console.log(err);
 		}
 	}
@@ -210,6 +243,7 @@ http.createServer((req, res) => {
 			return;
 		}
 		catch (err) {
+			responseCode = 404;
 			console.log(err);
 		}
 	}
@@ -250,6 +284,7 @@ http.createServer((req, res) => {
 			return;
 		}
 		catch (err) {
+			responseCode = 404;
 			console.log(err);
 		}
 	}
@@ -263,7 +298,8 @@ http.createServer((req, res) => {
 			pagecontent: `<h1>Posts tagged "${requested_tag}"</h1>`,
 			"entries": [],
 			renderRssFooter: true,
-			rssFooter: rssFooter
+			rssFooter: rssFooter,
+			footer: footer
 		}
 
 		const dir = '../blog-posts';
@@ -310,7 +346,7 @@ http.createServer((req, res) => {
 			// showdown (markdown) converter for mapping html tags to certain classes
 			metadata = converter.getMetadata();
 			tags = createTagArray(metadata.tags);
-			content = renderPost(metadata.title, metadata.date, tags, html_body, rssFooter, footer);
+			content = renderPost(metadata.title, metadata.date, tags, html_body, rssFooter, footer, metadata.description);
 			res.writeHead(responseCode, {
 				'content-type': 'text/html;charset=utf-8',
 			});
@@ -319,6 +355,7 @@ http.createServer((req, res) => {
 			return;
 		}
 		catch (err) {
+			responseCode = 404;
 			console.error(err);
 		}
 	}
@@ -342,6 +379,7 @@ http.createServer((req, res) => {
 			return;
 		}
 		catch (err) {
+			responseCode = 404;
 			console.error(err);
 		}
 	}
@@ -356,7 +394,7 @@ http.createServer((req, res) => {
 			sitemap += '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n';
 			
 			// Add static pages (some are main, some are secondary)
-			const staticPages = ['', 'about', 'projects', 'blog', 'software', 'md/endorsements'];
+			const staticPages = ['', 'about', 'projects', 'blog', 'solus', 'software', 'md/endorsements', 'md/pokemon-teams', 'md/chili'];
 			staticPages.forEach(page => {
 				const url = page === '' ? 'https://derekandersen.net/' : `https://derekandersen.net/${page}`;
 				sitemap += '  <url>\n';
@@ -402,6 +440,7 @@ http.createServer((req, res) => {
 			return;
 		}
 		catch (err) {
+			responseCode = 404;
 			console.error(err);
 		}
 	}
@@ -431,6 +470,7 @@ http.createServer((req, res) => {
 		return;
 		}
 			catch (err) {
+				responseCode = 404;
 				console.error(err);
 		}
 	}
@@ -459,6 +499,7 @@ http.createServer((req, res) => {
 			return;
 		}
 			catch (err) {
+				responseCode = 404;
 				console.error(err);
 		}
 	}
@@ -469,18 +510,28 @@ http.createServer((req, res) => {
 		try {
 			responseCode = 200;
 			body = fs.readFileSync(`../md/${selection}.md`, 'utf8');
-			html_body = converter.makeHtml(body);
+			html_body = mdConverter.makeHtml(body);
 			// showdown (markdown) converter for mapping html tags to certain classes
-			metadata = converter.getMetadata();
-			content = renderMD(metadata.title, html_body, footer);
-			res.writeHead(responseCode, {
+			metadata = mdConverter.getMetadata();
+			content = renderMD(metadata.title, html_body, footer, metadata.description);
+
+			const headers = {
 				'content-type': 'text/html;charset=utf-8',
-			});
+			};
+
+			// prevent indexing for some md pages
+			const noIndexMdPages = ['daisy'];
+			if (noIndexMdPages.includes(selection)) {
+				headers['X-Robots-Tag'] = 'noindex, nofollow';
+			}
+
+			res.writeHead(responseCode, headers);
 			res.write(content);
 			res.end();
 			return;
 		}
 		catch (err) {
+			responseCode = 404;
 			console.error(err);
 		}
 	}
@@ -499,6 +550,7 @@ http.createServer((req, res) => {
 			return;
 		}
 		catch (err) {
+			responseCode = 404;
 			console.error(err);
 		}
 	}
@@ -521,6 +573,7 @@ http.createServer((req, res) => {
 			return;
 		}
 		catch (err) {
+			responseCode = 404;
 			console.error(err);
 		}
 	}
@@ -537,6 +590,7 @@ http.createServer((req, res) => {
 			return;
 		}
 		catch (err) {
+			responseCode = 404;
 			console.log(err);
 		}
 	}
@@ -553,6 +607,7 @@ http.createServer((req, res) => {
 			return;
 		}
 		catch (err) {
+			responseCode = 404;
 			console.log(err);
 		}
 	}
@@ -569,6 +624,7 @@ http.createServer((req, res) => {
 			return;
 		}
 		catch (err) {
+			responseCode = 404;
 			console.log(err);
 		}
 	}
@@ -585,6 +641,7 @@ http.createServer((req, res) => {
 			return;
 		}
 		catch (err) {
+			responseCode = 404;
 			console.log(err);
 		}
 	}
@@ -601,6 +658,7 @@ http.createServer((req, res) => {
 			return;
 		}
 		catch (err) {
+			responseCode = 404;
 			console.log(err);
 		}
 	}
@@ -617,6 +675,7 @@ http.createServer((req, res) => {
 			return;
 		}
 		catch (err) {
+			responseCode = 404;
 			console.log(err);
 		}
 	}
@@ -658,16 +717,16 @@ function createTagArray (tags_string) {
 }
 
 // Returns the rendered HTML of a single blog post page
-function renderPost (title, date, tags, body, rssFooter, footer) {
+function renderPost (title, date, tags, body, rssFooter, footer, description) {
   template = fs.readFileSync('../templates/blog-post.mustache', 'utf8');
-  rendered = mustache.render(template, { title: title, date: date, tags: tags, body: body, rssFooter: rssFooter, footer: footer });
+  rendered = mustache.render(template, { title: title, date: date, tags: tags, body: body, rssFooter: rssFooter, footer: footer, description: description });
   return rendered;
 }
 
 // Returns the rendered HTML of a markdown page
-function renderMD (pagetitle, pagecontent, footer) {
+function renderMD (pagetitle, pagecontent, footer, description) {
   template = fs.readFileSync('../templates/md.mustache', 'utf8');
-  rendered = mustache.render(template, { pagetitle: pagetitle, pagecontent: pagecontent, footer: footer });
+  rendered = mustache.render(template, { pagetitle: pagetitle, pagecontent: pagecontent, footer: footer, description: description });
   return rendered;
 }
 
@@ -681,14 +740,14 @@ function renderEntry (title, date, number, description, filename) {
 // Returns the rendered HTML of a main page (a page with the header)
 function renderMainPage (pagetitle, pagecontent, footer) {
   template = fs.readFileSync('../templates/main-page.mustache', 'utf8');
-  rendered = mustache.render(template, { pagetitle: pagetitle, pagecontent: pagecontent, footer: footer });
+  rendered = mustache.render(template, { pagetitle: pagetitle, description: descriptions[pagetitle], pagecontent: pagecontent, footer: footer });
   return rendered;
 }
 
 // Returns the rendered HTML of a secondary page
 function renderSecondaryPage (pagetitle, pagecontent, footer) {
   template = fs.readFileSync('../templates/secondary-page.mustache', 'utf8');
-  rendered = mustache.render(template, { pagetitle: pagetitle, pagecontent: pagecontent, footer: footer });
+  rendered = mustache.render(template, { pagetitle: pagetitle, description: descriptions[pagetitle], pagecontent: pagecontent, footer: footer });
   return rendered;
 }
 

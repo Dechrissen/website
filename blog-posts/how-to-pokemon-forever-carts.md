@@ -66,3 +66,7 @@ Extras, if you're going all-out for a complete-in-box reproduction:
 1. For cartridge assembly, slide the 2 halves of the shell apart, lay the cartridge board in the shell, and re-assemble before inserting the screw in the back. Then apply the label.
 2. Download the [FlashGBX software](https://github.com/Lesserkuma/FlashGBX) and follow the instructions in the README. It's pretty user-friendly; just plug the GBxCart RW into your PC, run the software, and insert your new blank cartridge into the GBxCart RW.
 3. In FlashGBX, select your legally-obtained ROM and write it to the cartridge. It should auto-detect your flash cartridge type and adjust settings appropriately.
+
+Now the cartridge is ready to be used.
+
+Thanks for reading. If you found this helpful, please [support this blog](/support)!

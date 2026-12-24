@@ -1,5 +1,6 @@
 ---
 title: Pokémon Team Archive
+description: An archive of Derek Andersen's previously-used Pokémon teams, with write-ups.
 ---
 
 # Pokémon Team Archive

@@ -1,5 +1,6 @@
 ---
 title: How I Use AI
+description: How Derek Andersen uses AI in his projects.
 ---
 
 # How I Use AI

@@ -1,5 +1,6 @@
 ---
 title: Derek's Endorsements
+description: Derek Andersen's personal endorsements — things he likes and recommends.
 ---
 
 # Derek's Endorsements

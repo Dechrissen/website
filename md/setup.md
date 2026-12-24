@@ -1,10 +1,11 @@
 ---
 title: Derek's Computing Setup
+description: Derek Andersen's computing setup and machine specs.
 ---
 
 # Derek's Computing Setup
 
-_Last updated: 29 November 2026_
+_Last updated: 23 December 2026_
 
 An overview of my current computing configuration — machines, specs, peripherals.
 
@@ -13,10 +14,10 @@ An overview of my current computing configuration — machines, specs, periphera
 - Model: [Custom build](/blog/linux-workstation)
 - OS: Debian w/ GNOME
 - CPU: AMD Ryzen 9 5900XT (16C/32T) @ 4.9 GHz
-- RAM: 32 GB Crucial Ballistix DDR4 @ 3600 MT/s
-- GPU: AMD Radeon RX 6700 XT (12 GB)
+- RAM: 64 GB Corsair Vengeance LPX DDR4 @ 3600 MT/s
+- GPU: AMD Radeon RX 7900 XTX (24 GB)
 - Motherboard: ASUS Prime B550-Plus (ATX)
-- Power supply: Super Flower Leadex III Gold (750W)
+- Power supply: Super Flower Leadex VII Platinum (850W)
 - CPU cooler: Noctua NH-U12S 120mm single tower w/ dual NF-F12 fans
 - Fans: 2x Noctua NF-P14s redux-900 140mm / 3x Noctua NF-S12A 120mm
 - Case: Fractal Design Define R5
